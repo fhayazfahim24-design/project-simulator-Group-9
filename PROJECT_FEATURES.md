@@ -1,9 +1,7 @@
 # Implemented Features
-## T-15: Implement Password Reset
-Allow users to reset a forgotten password by email.
-*Status: Implemented*
 
-## T-15: Implement Password Reset
-Allow users to reset a forgotten password by email.
-*Status: Implemented*
+## T-15: Implement User Registration Page
 
+Create a registration form with name, email and password fields, including input validation.
+
+*Status: Implemented*
